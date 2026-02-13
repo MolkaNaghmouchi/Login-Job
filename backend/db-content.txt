@@ -1,0 +1,5 @@
+Table: User (Count: 4)
+- ID: 7618a18d-f48f-4027-9522-ab5a43714fac, Name: Test User, Email: test@example.com, Role: CANDIDATE
+- ID: d10d3182-e5e9-4566-a8da-1f4bbd1b7f68, Name: molka, Email: molka@esprit.tn, Role: CANDIDATE
+- ID: 73e8ccaf-0198-4f47-a4e4-333fc958cf29, Name: malek, Email: malek@esprit.tn, Role: CANDIDATE
+- ID: d1a09d40-7857-4c2c-b86c-6483bcb0463f, Name: awes, Email: awes@esprit.tn, Role: CANDIDATE
